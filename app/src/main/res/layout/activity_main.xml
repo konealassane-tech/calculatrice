@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etNombre1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Premier nombre"
+        android:inputType="numberDecimal" />
+
+    <EditText
+        android:id="@+id/etNombre2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Deuxième nombre"
+        android:inputType="numberDecimal"
+        android:layout_marginTop="10dp" />
+
+    <Button
+        android:id="@+id/btnAddition"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="+ Addition"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/btnSoustraction"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="- Soustraction" />
+
+    <Button
+        android:id="@+id/btnMultiplication"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="x Multiplication" />
+
+    <Button
+        android:id="@+id/btnDivision"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="/ Division" />
+
+    <TextView
+        android:id="@+id/tvResultat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Résultat : "
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginTop="30dp"
+        android:gravity="center" />
+
+</LinearLayout>
