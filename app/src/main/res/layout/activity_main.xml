@@ -32,24 +32,30 @@
         android:id="@+id/btnAddition"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Addition (+)" />
+        android:text="+" />
 
     <Button
         android:id="@+id/btnSoustraction"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Soustraction (-)" />
+        android:text="-" />
 
     <Button
         android:id="@+id/btnMultiplication"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Multiplication (x)" />
+        android:text="x" />
 
     <Button
         android:id="@+id/btnDivision"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Division (/)" />
+        android:text="/" />
+
+    <Button
+        android:id="@+id/btnPuissance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Puissance" />
 
 </LinearLayout>
