@@ -42,7 +42,14 @@ class MainActivity : AppCompatActivity() {
             "addition" -> n1 + n2
             "soustraction" -> n1 - n2
             "multiplication" -> n1 * n2
-            "division" -> n1 / n2
+            "division" -> {
+                if (n2 == 0.0) {
+                    Toast.makeText(this, "Division par zéro impossible", Toast.LENGTH_SHORT).show()
+                    return
+                } else {
+                    n1 / n2
+                }
+            }
             "puissance" -> Math.pow(n1, n2)
             else -> 0.0
         }
