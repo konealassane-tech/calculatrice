@@ -5,22 +5,12 @@
     android:orientation="vertical"
     android:padding="24dp">
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Calculatrice"
-        android:textSize="28sp"
-        android:textStyle="bold"
-        android:layout_gravity="center"
-        android:layout_marginBottom="24dp" />
-
     <EditText
         android:id="@+id/etNombre1"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Nombre 1"
-        android:inputType="numberDecimal"
-        android:layout_marginBottom="16dp" />
+        android:inputType="numberDecimal" />
 
     <EditText
         android:id="@+id/etNombre2"
@@ -28,43 +18,50 @@
         android:layout_height="wrap_content"
         android:hint="Nombre 2"
         android:inputType="numberDecimal"
-        android:layout_marginBottom="16dp" />
+        android:layout_marginTop="12dp" />
 
     <Button
         android:id="@+id/btnAddition"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Addition"
-        android:layout_marginBottom="12dp" />
+        android:layout_marginTop="20dp" />
 
     <Button
         android:id="@+id/btnSoustraction"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Soustraction"
-        android:layout_marginBottom="12dp" />
+        android:layout_marginTop="8dp" />
 
     <Button
         android:id="@+id/btnMultiplication"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Multiplication"
-        android:layout_marginBottom="12dp" />
+        android:layout_marginTop="8dp" />
 
     <Button
         android:id="@+id/btnDivision"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Division"
-        android:layout_marginBottom="16dp" />
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btnPuissance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Puissance"
+        android:layout_marginTop="8dp" />
 
     <TextView
         android:id="@+id/tvResultat"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Résultat : "
         android:textSize="22sp"
         android:textStyle="bold"
-        android:layout_gravity="center" />
+        android:layout_marginTop="24dp" />
 
 </LinearLayout>

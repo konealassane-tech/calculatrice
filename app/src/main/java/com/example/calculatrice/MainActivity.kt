@@ -20,37 +20,30 @@ class MainActivity : AppCompatActivity() {
         val btnSoustraction = findViewById<Button>(R.id.btnSoustraction)
         val btnMultiplication = findViewById<Button>(R.id.btnMultiplication)
         val btnDivision = findViewById<Button>(R.id.btnDivision)
+        val btnPuissance = findViewById<Button>(R.id.btnPuissance)
 
-        btnAddition.setOnClickListener { calculer("+", etNombre1, etNombre2, tvResultat) }
-        btnSoustraction.setOnClickListener { calculer("-", etNombre1, etNombre2, tvResultat) }
-        btnMultiplication.setOnClickListener { calculer("*", etNombre1, etNombre2, tvResultat) }
-        btnDivision.setOnClickListener { calculer("/", etNombre1, etNombre2, tvResultat) }
+        btnAddition.setOnClickListener { calculer("addition", etNombre1, etNombre2, tvResultat) }
+        btnSoustraction.setOnClickListener { calculer("soustraction", etNombre1, etNombre2, tvResultat) }
+        btnMultiplication.setOnClickListener { calculer("multiplication", etNombre1, etNombre2, tvResultat) }
+        btnDivision.setOnClickListener { calculer("division", etNombre1, etNombre2, tvResultat) }
+        btnPuissance.setOnClickListener { calculer("puissance", etNombre1, etNombre2, tvResultat) }
     }
 
     private fun calculer(operation: String, etNombre1: EditText, etNombre2: EditText, tvResultat: TextView) {
-        val str1 = etNombre1.text.toString()
-        val str2 = etNombre2.text.toString()
+        val n1 = etNombre1.text.toString().toDoubleOrNull()
+        val n2 = etNombre2.text.toString().toDoubleOrNull()
 
-        if (str1.isEmpty() || str2.isEmpty()) {
-            Toast.makeText(this, "Veuillez entrer les deux nombres", Toast.LENGTH_SHORT).show()
+        if (n1 == null || n2 == null) {
+            Toast.makeText(this, "Veuillez entrer deux nombres", Toast.LENGTH_SHORT).show()
             return
         }
 
-        val n1 = str1.toDouble()
-        val n2 = str2.toDouble()
-
         val resultat = when (operation) {
-            "+" -> n1 + n2
-            "-" -> n1 - n2
-            "*" -> n1 * n2
-            "/" -> {
-                if (n2 == 0.0) {
-                    Toast.makeText(this, "Division par zéro impossible", Toast.LENGTH_SHORT).show()
-                    return
-                } else {
-                    n1 / n2
-                }
-            }
+            "addition" -> n1 + n2
+            "soustraction" -> n1 - n2
+            "multiplication" -> n1 * n2
+            "division" -> n1 / n2
+            "puissance" -> Math.pow(n1, n2)
             else -> 0.0
         }
 
